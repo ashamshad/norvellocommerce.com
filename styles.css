@@ -12,3 +12,5 @@ p, li { color: var(--ink); }
 .lead { font-size: 1.15rem; color: var(--muted); }
 a { color: var(--accent); }
 footer { border-top: 1px solid var(--line); padding-top: 20px; padding-bottom: 32px; color: var(--muted); font-size: 0.9rem; }
+h3 { font-size: 1.05rem; margin: 24px 0 6px; }
+code { font-size: 0.85em; word-break: break-all; }
